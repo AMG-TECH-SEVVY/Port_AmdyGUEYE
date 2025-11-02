@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amdy Gueye - Data Analyst & BI Specialist</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            color: #764ba2;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #555;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #764ba2;
+        }
+
+        .about-text {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #555;
+            text-align: justify;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .skill-category {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 25px;
+            border-radius: 15px;
+            color: white;
+            transition: transform 0.3s ease;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-10px);
+        }
+
+        .skill-category h3 {
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .skill-category ul {
+            list-style: none;
+        }
+
+        .skill-category li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .skill-category li:last-child {
+            border-bottom: none;
+        }
+
+        .experience-item, .education-item {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            border-left: 5px solid #667eea;
+            transition: all 0.3s ease;
+        }
+
+        .experience-item:hover, .education-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .experience-item h3, .education-item h3 {
+            color: #764ba2;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .date {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+            display: inline-block;
+            background: #e8eaf6;
+            padding: 5px 15px;
+            border-radius: 20px;
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .cert-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .cert-card:hover {
+            transform: scale(1.05);
+        }
+
+        .cert-card h4 {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        .cert-card p {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        .languages {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .language-item {
+            flex: 1;
+            min-width: 200px;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .language-item h3 {
+            color: #764ba2;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            font-size: 1.1em;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .subtitle {
+                font-size: 1.1em;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Amdy Gueye</h1>
+            <p class="subtitle">Data Analyst | Business Intelligence Specialist | Machine Learning Engineer</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span>Dakar, Sénégal</span>
+                </div>
+                <div class="contact-item">
+                    <span>📞</span>
+                    <span>+221 770 943 320</span>
+                </div>
+                <div class="contact-item">
+                    <span>✉️</span>
+                    <span>gueyeamdy457@gmail.com</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="section">
+            <h2>À Propos</h2>
+            <p class="about-text">
+                Étudiant en Master 2 en Business Intelligence à l'Université Cheikh Anta Diop (UCAD), je me spécialise en Data Analytics avec une expertise approfondie en Python, SQL, Apache Spark, Talend, Power BI et Data Visualization. Passionné par l'analyse des données et les technologies émergentes, je mets mes compétences en modélisation prédictive, Big Data et Business Intelligence au service de la prise de décision stratégique. Mon objectif est de transformer des données complexes en insights actionnables pour optimiser la performance organisationnelle.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Compétences Techniques</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>🗄️ Bases de Données</h3>
+                    <ul>
+                        <li>MySQL & PostgreSQL</li>
+                        <li>SQL Server & Oracle</li>
+                        <li>MongoDB & Cassandra</li>
+                        <li>Redis</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>💻 Développement</h3>
+                    <ul>
+                        <li>Python & Django</li>
+                        <li>JavaScript & R</li>
+                        <li>Java & Spring Boot</li>
+                        <li>Flutter & Dart</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>🤖 IA & Machine Learning</h3>
+                    <ul>
+                        <li>Scikit-learn</li>
+                        <li>TensorFlow & PyTorch</li>
+                        <li>Réseaux de Neurones</li>
+                        <li>SVM & Random Forest</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>📊 Big Data & BI</h3>
+                    <ul>
+                        <li>Hadoop & Apache Spark</li>
+                        <li>Talend & Power BI</li>
+                        <li>Data Warehousing</li>
+                        <li>OLTP & OLAP</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>☁️ Cloud & MLOps</h3>
+                    <ul>
+                        <li>AWS & Google Cloud</li>
+                        <li>Microsoft Azure</li>
+                        <li>Kubernetes</li>
+                        <li>Docker</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>🔧 Outils de Collaboration</h3>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>GitLab</li>
+                        <li>Linux & Windows</li>
+                        <li>Pandas & NumPy</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Expérience & Projets</h2>
+            
+            <div class="experience-item">
+                <span class="date">En cours</span>
+                <h3>Élaboration d'un Outil Générique de Détection de Règles</h3>
+                <p>Développement d'un système avancé pour la détection automatique de règles dans de grandes masses de données, utilisant des algorithmes de Machine Learning et de traitement de données massives.</p>
+                <div style="margin-top: 10px;">
+                    <span class="badge">Python</span>
+                    <span class="badge">Big Data</span>
+                    <span class="badge">Machine Learning</span>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <span class="date">29/07/2024 - 12/10/2024</span>
+                <h3>Stage ANSD - Développement Application NIAXTU</h3>
+                <p>Développement d'une application complète avec analyse statistique approfondie pour l'Agence Nationale de la Statistique et de la Démographie. Mise en œuvre de solutions d'analyse de données et de visualisation pour faciliter la prise de décision.</p>
+                <div style="margin-top: 10px;">
+                    <span class="badge">Python</span>
+                    <span class="badge">Analyse Statistique</span>
+                    <span class="badge">Data Visualization</span>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <h3>Système de Recommandation Collaboratif</h3>
+                <p>Développement d'un système de recommandation avancé utilisant la factorisation matricielle pour prédire les préférences utilisateurs et générer des recommandations personnalisées.</p>
+                <div style="margin-top: 10px;">
+                    <span class="badge">Machine Learning</span>
+                    <span class="badge">Python</span>
+                    <span class="badge">Algorithmes</span>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <h3>Apprentissage Supervisé & Non Supervisé</h3>
+                <p>Implémentation et optimisation de modèles de Machine Learning incluant les Réseaux de Neurones, SVM, Random Forest et K-Means pour diverses applications d'analyse prédictive.</p>
+                <div style="margin-top: 10px;">
+                    <span class="badge">Deep Learning</span>
+                    <span class="badge">Classification</span>
+                    <span class="badge">Clustering</span>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <h3>Traitement de Données en Masse</h3>
+                <p>Utilisation de Hadoop, Spark, Talend, Pandas et NumPy pour le traitement et l'analyse de grandes masses de données, avec optimisation des performances et scalabilité.</p>
+                <div style="margin-top: 10px;">
+                    <span class="badge">Hadoop</span>
+                    <span class="badge">Spark</span>
+                    <span class="badge">Big Data</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Formation</h2>
+            
+            <div class="education-item">
+                <span class="date">2024-2025</span>
+                <h3>Master 2 Business Intelligence (En cours)</h3>
+                <p><strong>Université Cheikh Anta Diop (UCAD)</strong></p>
+                <p>Spécialisation en Data Analytics, Big Data, et Intelligence d'Affaires</p>
+            </div>
+
+            <div class="education-item">
+                <span class="date">2023-2024</span>
+                <h3>Master 1 Système Information Répartie</h3>
+                <p><strong>Université Cheikh Anta Diop (UCAD)</strong></p>
+                <p>Systèmes distribués et architectures informatiques</p>
+            </div>
+
+            <div class="education-item">
+                <span class="date">2022-2023</span>
+                <h3>Licence en Génie Logiciel</h3>
+                <p><strong>Université Cheikh Anta Diop (UCAD)</strong></p>
+                <p>Développement logiciel et ingénierie informatique</p>
+            </div>
+
+            <div class="education-item">
+                <span class="date">2019-2020</span>
+                <h3>Baccalauréat Série S2</h3>
+                <p><strong>Lycée Seydina Limamou Laye</strong></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Certifications</h2>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <h4>Power BI, Tableau & SQL Analysis</h4>
+                    <p>Udemy - 2025</p>
+                </div>
+                <div class="cert-card">
+                    <h4>Deep Learning Interview Preparation</h4>
+                    <p>Udemy - 2025</p>
+                </div>
+                <div class="cert-card">
+                    <h4>English - Upper Intermediate</h4>
+                    <p>Engage - 2025</p>
+                </div>
+                <div class="cert-card">
+                    <h4>Artificial Intelligence</h4>
+                    <p>Coursera - 2024</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Langues & Divers</h2>
+            <div class="languages">
+                <div class="language-item">
+                    <h3>🇫🇷 Français</h3>
+                    <p>Courant</p>
+                </div>
+                <div class="language-item">
+                    <h3>🇬🇧 Anglais</h3>
+                    <p>Courant</p>
+                </div>
+                <div class="language-item">
+                    <h3>🚗 Permis de Conduire</h3>
+                    <p>Catégorie B</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2025 Amdy Gueye - Data Analyst & Business Intelligence Specialist</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Disponible pour opportunités professionnelles et collaborations</p>
+        </footer>
+    </div>
+</body>
+</html>
